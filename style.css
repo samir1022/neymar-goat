@@ -1,0 +1,68 @@
+body {
+    background-color: #11141a; /* Fundo preto/cinza escuro moderno */
+    color: #e6e8ea; /* Texto claro para dar contraste */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Alteração de fonte */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Caixa estrutural para centralizar e embelezar o conteúdo */
+.container {
+    background-color: #1a1e26; /* Fundo interno um pouco mais claro */
+    max-width: 700px; /* Largura máxima da caixinha */
+    margin: 30px auto; /* Centraliza a div na tela (margem externa) */
+    padding: 35px; /* Espaçamento interno */
+    border: 3px solid #f6b93b; /* Borda dourada representando o ouro e o sucesso do atleta */
+    border-radius: 12px; /* Cantos arredondados na borda */
+}
+
+/* Estilização do Título Principal (h1) */
+h1 {
+    color: #f6b93b; /* Cor dourada em destaque */
+    text-align: center; /* Alinhamento de texto centralizado */
+    font-size: 32px;
+    margin-bottom: 25px;
+    text-transform: uppercase; /* Deixa o texto em letras maiúsculas */
+}
+
+/* Estilização dos Subtítulos (h2) */
+h2 {
+    color: #00a8ff; /* Azul esportivo (referência à seleção e ao brilho do craque) */
+    border-bottom: 2px solid #333b4d; /* Linha de divisão discreta */
+    padding-bottom: 8px; /* Espaço entre o texto e a linha */
+    margin-top: 30px;
+}
+
+/* Estilização dos Parágrafos (p) */
+p {
+    line-height: 1.7; /* Melhora a leitura espaçando as linhas */
+    text-align: justify; /* Alinhamento de texto justificado */
+    font-size: 16px;
+    color: #cbd5e1;
+}
+
+/* Estilização da Imagem (img) */
+.foto-perfil {
+    width: 100%; /* Adapta a largura dinamicamente ao container */
+    height: auto; /* Mantém a proporção vertical */
+    max-height: 380px; /* Limita a altura máxima */
+    border-radius: 8px; /* Bordas arredondadas na imagem */
+    border: 1px solid #333b4d;
+    margin-bottom: 20px; /* Espaço inferior */
+}
+
+/* Estilização das listas (ul, ol e li) */
+ul, ol {
+    padding-left: 20px; /* Alinha o recuo das listas */
+}
+
+li {
+    padding: 8px 0; /* Dá um respiro vertical entre cada item listado */
+    font-size: 15px;
+    color: #e6e8ea;
+}
+
+/* Destaque para os anos e nomes de times */
+strong {
+    color: #f6b93b;
+}
